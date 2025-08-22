@@ -1,0 +1,31 @@
+User-agent: *
+Allow: /
+
+# Important pages
+Allow: /services/
+Allow: /locations/
+Allow: /css/
+Allow: /js/
+Allow: /images/
+
+# Sitemap location
+Sitemap: https://ductlessminisplitshaymarketva.com/sitemap.xml
+
+# Crawl delay for politeness
+Crawl-delay: 1
+
+# Block common bot traps
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /private/
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-includes/
+
+# Allow search engines to index important content
+Allow: /services/ductless-mini-split-installation.html
+Allow: /services/mini-split-repair.html
+Allow: /services/emergency-hvac-repair.html
+Allow: /locations/manassas-va.html
+Allow: /locations/gainesville-va.html
+Allow: /locations/warrenton-va.html
